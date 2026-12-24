@@ -39,8 +39,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/hovancik/stretchly.git
-        tag: v1.22.1
-        commit: d150ac4c97da1ce20f4858389fc6790db52a6402
+        tag: v1.23.0
+        commit: 154423e82b2b94f98c72e386abf1f16ee13f3a9b
         x-checker-data:
           type: json
           url: https://api.github.com/repos/hovancik/stretchly/releases/latest
